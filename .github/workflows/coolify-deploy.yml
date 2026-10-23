@@ -27,7 +27,7 @@ jobs:
           COOLIFY_TOKEN: ${{ secrets.COOLIFY_API_TOKEN }}
           # Manuals app UUID (dinghygo-manuals on Hetzner CPX32)
           APP_UUID: s2w9jmhns4kxn6h9hq05l18v
-          COOLIFY_URL: http://49.13.72.89:8000
+          COOLIFY_URL: https://deploy.dinghygo.com  # deploy-only HTTPS door; :8000 is IP-restricted since 2026-10-23
         run: |
           if [ -z "$COOLIFY_TOKEN" ]; then
             echo "::error::COOLIFY_API_TOKEN secret is not set — see workflow file header for setup"
