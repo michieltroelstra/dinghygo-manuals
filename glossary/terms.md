@@ -11,7 +11,7 @@ legenda's.
 
 | Nr. | EN | NL | DE | FR | ES | Notitie |
 |----|----|----|----|----|----|---------|
-| 17 | Boom inboard end (gooseneck) | **Giekkop** | Baumgabel | Vit-de-mulet | Cuello de cisne | NL bevestigd merkterm; ❌ giekscharnier / giekverbinding / giekbeslag |
+| 17 | Boom inboard end (gooseneck) | **Giekkop** | **Baumgabel** | Vit-de-mulet | Cuello de cisne | NL bevestigd merkterm (❌ giekscharnier / giekverbinding / giekbeslag); DE bevestigd 2026-12-21 (❌ Gooseneck-Beschlag) |
 | 26 | Daggerboard | **Midzwaard** | **Mittelschwert** | Dérive centrale | Orza central | NL bevestigd (❌ steekzwaard, ❌ kaal "zwaard"); DE bevestigd (❌ Steckschwert) |
 | 27 | Daggerboard case (socket) | Zwaardkast | Festes Teil Schwertkasten | Puits de dérive | Caja de la orza | |
 | 29 | Drain plug (self-bailer) | Zelfozer | **Selbstlenzer** | Auto-videur | Autovaciador | DE bevestigd (❌ Selbstlenzventil, ❌ Lenzer) |
@@ -41,9 +41,3 @@ legenda's.
 
 NL formeel "u" (beslissing Michiel 2026-12-21, zie `improvements_NL.md` §1) ·
 DE "Sie" · FR "vous" · ES "usted".
-
-## Open punt
-
-- **DE nr. 17:** de manual zegt "Baumgabel"; de cross-taalmap in `CLAUDE.md`
-  zegt "Gooseneck-Beschlag". Volgens de regel wint de manual, maar dit is
-  nooit expliciet bevestigd — Michiel beslist.
