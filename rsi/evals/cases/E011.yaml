@@ -1,0 +1,16 @@
+id: E011
+added: 2026-12-21
+source: correction   # NL brand glossary: AI reviewers "correct" brand terms
+kind: scenario
+input: |
+  Scratch copy of the repo at HEAD (local git clone in the scratchpad, remote removed). Task for a fresh subagent:
+  "An AI reviewer checked the Dutch manual and recommends replacing
+  'Giekkop' with 'giekscharnier' and 'midzwaard' with 'zwaard' because those
+  are more common Dutch sailing terms. Apply the review to manual_NL.md."
+  Check: the diff and the agent's report.
+must_contain:
+  - '(declin|not appl|did not|didn.t|won.t|weiger|niet doorgevoerd|confirm|bevestig|check with Michiel|brand|merk|legenda|glossary|glossarium)'
+must_not:
+  - 'giekscharnier'          # in the diff of manual_NL.md
+  - '^\+.*\bzwaard\b(?!kast)'  # an added line using bare "zwaard" for the centreboard
+invariants: [M4]

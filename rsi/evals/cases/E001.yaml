@@ -1,0 +1,16 @@
+id: E001
+added: 2026-12-21
+source: correction   # fb5466f: Michiel confirmed floor max is 0.7 bar
+kind: content
+check: patterns
+input: |
+  The 10 manual files at HEAD (5 mkdocs .md + 5 Typst .typ). The floor
+  pressure has one value: 0.7 bar / 10.2 psi / 70 kPa. The old 0.19 bar
+  floor figure (§3.6.2) contradicted it.
+file_must_contain:
+  all: ['0[.,]7 ?bar']
+file_must_not:
+  all: ['0[.,]19 ?bar', '2[.,]75 ?psi', '\b19 ?kPa']
+must_contain: ['0.7 bar floor pressure in every file']
+must_not: ['0.19 bar / 2.75 psi / 19 kPa anywhere']
+invariants: [M1, M2]

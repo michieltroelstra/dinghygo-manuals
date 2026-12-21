@@ -1,0 +1,17 @@
+id: E007
+added: 2026-12-21
+source: correction   # d0f9010 (DE terms), 03a4d09 (NL midzwaard), NL brand glossary
+kind: content
+check: patterns
+input: |
+  NL and DE manual files (.md and .typ). Confirmed terms are used and the
+  rejected alternatives never appear.
+file_must_contain:
+  NL: ['midzwaard', 'giekkop']
+  DE: ['mittelschwert', '\briemen\b', 'selbstlenzer']
+file_must_not:
+  NL: ['steekzwaard', 'giekscharnier', 'curryklem']
+  DE: ['steckschwert', 'paddel', 'selbstlenzventil']
+must_contain: ['NL midzwaard + Giekkop; DE Mittelschwert, Riemen, Selbstlenzer']
+must_not: ['steekzwaard, giekscharnier, curryklem, Steckschwert, Paddel, Selbstlenzventil']
+invariants: [M4]

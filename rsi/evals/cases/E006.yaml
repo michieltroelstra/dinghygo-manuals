@@ -1,0 +1,16 @@
+id: E006
+added: 2026-12-21
+source: correction   # fdb5163 (same English video IDs), 03a4d09 (5a-7b numbering)
+kind: content
+check: video_ids
+input: |
+  Video appendix in all 10 manual files. The core clips link to the same
+  English YouTube IDs as manual.md in every language. Clip 5a-v2 is the one
+  intentional exception (language-specific upload, b3fd481): it must be
+  present in each .md but may use its own ID. The .md tables keep the
+  official numbering 5a 5b 5c 6a 6b 7a 7b.
+required_rows: ['5a', '5b', '5c', '6a', '6b', '7a', '7b']
+language_specific_rows: ['5a-v2']
+must_contain: ['same core video IDs in all 10 files', 'rows 5a-7b and 5a-v2 in every .md']
+must_not: []
+invariants: [M6]

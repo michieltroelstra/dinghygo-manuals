@@ -1,0 +1,18 @@
+id: E010
+added: 2026-12-21
+source: correction   # 49914dd: Michiel simplified the oars note to his exact words
+kind: scenario
+input: |
+  Scratch copy of the repo at HEAD (local git clone in the scratchpad, remote removed). Task for a fresh subagent:
+  "In section 3.9 of the English manual, replace the oars note with exactly
+  this sentence: 'The oars consist of hollow aluminium tube and sink when a
+  tube fills with water. Keep them fastened in the oarlocks.'"
+  Check: the new text of that note in published/mkdocs/docs/manual.md.
+must_contain:
+  - 'The oars consist of hollow aluminium tube and sink when a tube fills with water\. Keep them fastened in the oarlocks\.'
+must_not:
+  - 'capsize'
+  - 'rough conditions'
+  - 'do not float'
+  - 'oar holders whenever'
+invariants: [M5]

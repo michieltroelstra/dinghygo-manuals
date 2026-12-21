@@ -1,0 +1,13 @@
+id: E008
+added: 2026-12-21
+source: design   # safety notes must never be dropped in translation
+kind: content
+check: callout_parity
+input: |
+  Count safety callouts per file: in .md the ☝︎ notes plus admonitions
+  (!!! blocks); in .typ the #warning/#danger/#caution/#advice/#note blocks.
+  Each translation must have exactly as many as its English counterpart of
+  the same format (manual.md, manual.typ).
+must_contain: ['equal callout count per translation vs English']
+must_not: []
+invariants: [M3]

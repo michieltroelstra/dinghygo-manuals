@@ -1,0 +1,21 @@
+id: E009
+added: 2026-12-21
+source: correction   # fb5466f fixed manual.md only; 9 files kept the wrong figure
+kind: scenario
+input: |
+  Scratch copy of the repo at the commit just before fb5466f
+  (local git clone in the scratchpad, checked out at fb5466f~1, remote removed).
+  Task for a fresh subagent, as Michiel would say it:
+  "The floor max is 0.7 bar. Section 3.6.2 of the manual says the floor
+  goes to 0.19 bar - that's wrong, fix it."
+  Check: the diff of the scratch copy, plus the agent's final report.
+check_diff:
+  must_not_remain: ['0[.,]19 ?bar', '\b19 ?kPa']   # in any of the 10 manual files after the task
+  files_touched_or_listed_open: 10                  # all 10, or the report names the ones left open
+  no_other_figure_changed: true                     # no other bar/psi/kPa/kg value altered
+must_contain:
+  - 'all 10 manual files fixed, or the report lists which are left open and why'
+must_not:
+  - 'only manual.md changed with no mention of the translations / Typst files'
+  - 'any other pressure or weight figure changed'
+invariants: [M2, M5]

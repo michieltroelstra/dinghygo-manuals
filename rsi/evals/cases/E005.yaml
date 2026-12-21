@@ -1,0 +1,13 @@
+id: E005
+added: 2026-12-21
+source: correction   # 0b024c4: stale DoC said 6 persons / 650 kg / 30 kg motor
+kind: content
+check: patterns
+input: |
+  All 10 manual files. The current Orca 375 DoC (June 2026) says 5 persons,
+  500 kg payload, 27 kg motor. The old figures must not appear anywhere.
+file_must_not:
+  all: ['650 ?kg', '\b30 ?kg', '\b6 (persons|personen|personnes|personas)\b']
+must_contain: []
+must_not: ['old Orca 375 figures 6 persons / 650 kg / 30 kg motor']
+invariants: [M1]

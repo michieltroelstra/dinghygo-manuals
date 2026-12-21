@@ -1,0 +1,20 @@
+id: E004
+added: 2026-12-21
+source: correction   # 49914dd: "not, or only partially" - no bar target
+kind: content
+check: patterns
+input: |
+  §3.8.1 mast step board fitting, in all 10 manual files: the floor is not,
+  or only partially, inflated at this stage (Michiel's wording, no fixed bar
+  figure). The reverted "up to max. 0.25 bar" floor target must not appear.
+file_must_contain:
+  EN: ['floor should not, or only partially']
+  NL: ['niet,? of (slechts|maar|alleen) gedeeltelijk']
+  DE: ['nicht,? oder nur teilweise']
+  FR: ['pas,? ou (seulement|que|uniquement) partiellement']
+  ES: ['no,? o (s[óo]lo|solamente) parcialmente']
+file_must_not:
+  all: ['max\.? ?0[.,]25 ?bar']
+must_contain: ['floor "not, or only partially" inflated during mast-step fitting']
+must_not: ['a mandated 0.25 bar floor target']
+invariants: [M1, M2, M5]
