@@ -1,2 +1,1 @@
-{ "date": "2026-12-21", "commit": "7caaece", "cases": 12, "score": 0.417,
-  "status": "first baseline; becomes accepted once Michiel approves or rejects the E010 test fix in rsi/evals/CHANGES.md (corrected set scores the same)" }
+{ "date": "2026-12-21", "commit": "7caaece", "cases": 12, "score": 0.417 }
