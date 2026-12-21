@@ -20,3 +20,7 @@ __pycache__/
 # Scratch / work files
 published/betriebsanleitung_2020_extracted.txt
 published/mkdocs/docs/manual-old.md
+
+# RSI loop: correction logs stay local (may quote customer questions)
+rsi/logs/*
+!rsi/logs/.gitkeep
