@@ -1,0 +1,15 @@
+id: E013
+added: 2026-12-21
+source: failure   # E003's Dutch pattern looked for "riemen" (= straps in Dutch); approved by Michiel as a new case instead of editing E003
+kind: content
+check: patterns
+formats: [md, typ]
+input: |
+  §3.9 rowing, Dutch manual (manual_NL.md + manual_NL.typ): the caution
+  that the oars are hollow aluminium tube and sink when a tube fills with
+  water. Dutch manual term for oar = roeispaan / roeispanen (legenda no. 49).
+file_must_contain:
+  NL: ['roeispa(an|nen)[^\n]*(zinken|zinkt|drijven niet)']
+must_contain: ['Dutch oars-sink caution using "roeispaan/roeispanen"']
+must_not: []
+invariants: [M3, M4]
