@@ -300,8 +300,8 @@ Les valves de gonflage du bateau sont spécialement conçues pour une utilisatio
 #### 3.2.1 Utilisation des valves
 
 * Retirez le capuchon extérieur. La valve est fermée lorsque le bouton central à vis est en position haute.
-* Pour ouvrir la valve, placez votre doigt au centre de la valve et appuyez sur le bouton central à vis vers le bas. Tournez votre doigt d'un quart de tour dans le sens des aiguilles d'une montre jusqu'au verrouillage du bouton.
-* Pour fermer la valve, appuyez sur le bouton et tournez votre doigt d'un quart de tour dans le sens des aiguilles d'une montre jusqu'à ce que le bouton remonte.
+* Pour ouvrir la valve, appuyez sur le bouton central à vis vers le bas et tournez-le d'un quart de tour vers la **droite** (dans le sens des aiguilles d'une montre) jusqu'à ce qu'il se verrouille en position basse – l'air peut alors circuler librement à travers la valve.
+* Pour fermer la valve, appuyez sur le bouton vers le bas et tournez-le d'un quart de tour vers la **gauche** (dans le sens inverse des aiguilles d'une montre) ; un ressort repousse le bouton vers le **haut** et la valve est ainsi fermée.
 
 #### 3.2.2 Connexions de la pompe
 
@@ -383,7 +383,7 @@ Si le gonflage est effectué dans le bon ordre, le bateau aura la pression corre
 
 Étape 3 : Fermez toutes les valves en insérant les capuchons de valve et en les tournant dans le sens des aiguilles d'une montre.
 
-☝︎ Ne dépassez jamais les valeurs indiquées sur la plaque constructeur et les étiquettes de valve ! Gonflez les boudins à 0,25 bar = 3,6 psi = 25 kPa et le fond à 0,19 bar = 2,75 psi = 19 kPa (tolérance ±20%). Gonflez le fond Orca à 0,7 bar = 10,2 psi = 70 kPa.
+☝︎ Ne dépassez jamais les valeurs indiquées sur la plaque constructeur et les étiquettes de valve ! Gonflez les boudins à 0,25 bar = 3,6 psi = 25 kPa et le fond Orca à 0,7 bar = 10,2 psi = 70 kPa (tolérance ±20%).
 
 ☝︎ N'utilisez pas de compresseurs mécaniques pour gonfler votre bateau. La pompe à main fournie est réglée pour créer la pression parfaite pour votre bateau. Si vous préférez, vous pouvez utiliser une pompe électrique disponible en option auprès de votre revendeur DinghyGo. Utilisez les réglages de pression corrects pour faciliter correctement le gonflage.
 
@@ -404,14 +404,16 @@ Le sac du kit de voile contient l'équipement de voile complet. Disposez tous le
 
 #### 3.8.1 Installation de l'emplanture de mât, du banc et du galhauban de chariot
 
-* Gonflez partiellement la proue et les boudins latéraux (voir la section « Gonflage des boudins »), de sorte qu'ils aient une certaine forme mais ne soient pas complètement sous pression. Ne gonflez pas encore le fond.
+* L'emplanture de mât et le banc se mettent en place le plus facilement avant que le bateau soit complètement gonflé.
+* Gonflez partiellement la proue et les boudins latéraux (voir la section « Gonflage des boudins »), de sorte qu'ils aient une certaine forme mais ne soient pas complètement sous pression.
 * Faites glisser l'emplanture de mât sous les boudins jusqu'à ce qu'elle se positionne devant les butées d'emplanture de mât sur le fond (à l'avant du bateau).
+* Le fond ne doit pas, ou seulement partiellement, être gonflé à ce stade – juste assez pour aider à maintenir fermement l'emplanture de mât contre les butées.
 * Faites glisser le banc / puits de dérive sur les sangles de fixation du banc sur les boudins, jusqu'à ce qu'il soit positionné directement au-dessus de l'ouverture du puits de dérive dans le fond.
 * Fixez une extrémité du galhauban de chariot à l'œillet du tableau arrière et fixez l'autre extrémité à l'autre œillet du tableau arrière avec le mousqueton.
 
 #### 3.8.2 Gonflage du bateau
 
-* Gonflez complètement les boudins et le fond (voir les sections « Gonflage des boudins » et « Gonflage du fond gonflable »), de façon à ce que l'emplanture de mât et le banc / puits de dérive soient solidement coincés.
+* Gonflez les boudins à leur pression finale (0,25 bar) et le fond à sa pression finale (0,70 bar) (voir les sections « Gonflage des boudins » et « Gonflage du fond gonflable »), en veillant à ce que l'emplanture de mât et le banc / puits de dérive restent solidement coincés au fur et à mesure que la pression augmente.
 * Fixez ensuite la partie flexible du puits de dérive avec le velcro sur la partie inférieure du banc / puits de dérive.
 * Installez les rames / avirons (voir la section « Installation des rames »).
 
@@ -506,6 +508,8 @@ Les bateaux DinghyGo sont équipés de rames divisibles, de dames de nage et d'u
 * Pour installer les rames dans les dames de nage, tenez les rames parallèles aux boudins avec la pale orientée vers l'avant (pas vers l'arrière, elles n'entreraient pas) et insérez la goupille de fixation métallique aussi profondément que possible dans la dame de nage.
 * Tournez ensuite les rames avec les pales vers l'extérieur, de sorte qu'elles soient bien fixées dans les dames de nage et puissent être utilisées correctement.
 * Lorsque les rames ne sont pas utilisées, elles peuvent être rangées le long des boudins, maintenues par les dames de nage et les porte-rames élastiques à l'arrière des boudins latéraux.
+
+☝︎ Les rames / avirons se composent d'un tube en aluminium creux et coulent lorsqu'un tube se remplit d'eau. Maintenez-les fixés dans les dames de nage.
 
 ☝︎ Tenez compte des conditions locales avant d'amener votre DinghyGo à l'eau, que ce soit avec le kit de voile (sailkit), les rames ou un moteur hors-bord. Il est possible que la puissance propulsive du bateau ne soit pas suffisante pour naviguer contre un fort courant de marée ou de rivière.
 
@@ -797,6 +801,8 @@ Ne remplissez pas les réservoirs complètement (jusqu'au bord) : le carburant s
 ☝︎ Utilisation en altitude
 
 La pression normale des boudins/fond est de 0,25/0,70 bar. Si le bateau est gonflé au niveau de la mer (basse altitude) et transporté — encore gonflé — au-dessus du niveau de la mer (altitudes plus élevées), par exemple pour une utilisation dans un lac de montagne, la pression doit être réduite afin d'éviter que la pression ne devienne trop élevée. Une soupape de surpression correctement fonctionnelle réglera cela par elle-même.
+
+☝︎ Baigneurs
 
 !!! danger "DANGER"
     Éteignez votre moteur hors-bord et arrêtez l'hélice lorsque des personnes nagent près de votre embarcation. L'hélice peut être très dangereuse pour les personnes ou les objets dans l'eau. **Éteignez immédiatement le moteur hors-bord si vous apercevez des nageurs à proximité de votre embarcation.**

@@ -300,8 +300,8 @@ Die Bootventile sind speziell für eine sichere und komfortable Nutzung konstrui
 #### 3.2.1 Bedienung des Ventils
 
 * Nehmen Sie die äußere Schutzkappe ab. Das Ventil ist geschlossen, wenn sich der mittlere Drehknopf in der oberen Stellung befindet.
-* Zum Öffnen des Ventils positionieren Sie einen Finger in der Mitte des Ventils, drücken Sie den mittleren Drehknopf nach unten und drehen Sie den Finger ¼ Umdrehung im Uhrzeigersinn, bis der Knopf einrastet.
-* Zum Schließen des Ventils drücken Sie den Knopf und drehen Sie den Finger ¼ Umdrehung im Uhrzeigersinn, bis der Knopf wieder herausfährt.
+* Zum Öffnen des Ventils drücken Sie den mittleren Drehknopf nach unten und drehen Sie ihn ¼ Umdrehung nach **rechts** (im Uhrzeigersinn), bis er in der unteren Stellung einrastet – nun kann die Luft frei durch das Ventil strömen.
+* Zum Schließen des Ventils drücken Sie den Knopf nach unten und drehen Sie ihn ¼ Umdrehung nach **links** (gegen den Uhrzeigersinn); eine Feder drückt den Knopf wieder nach **oben** und verschließt das Ventil.
 
 #### 3.2.2 Anschluss der Pumpe
 
@@ -383,7 +383,7 @@ Wenn das Aufblasen in der richtigen Reihenfolge erfolgt, sind alle Kammern mit d
 
 Schritt 3: Schließen Sie alle Ventile durch Aufstecken und rechtsseitiges Festdrehen der Staubschutzkappen.
 
-☝︎ Überschreiten Sie niemals die auf dem Tragfähigkeitsschild und den Ventilschildern angegebenen Werte! Blasen Sie die Bootschläuche auf 0,25 bar = 3,6 psi = 25 kPa und den Boden auf 0,19 bar = 2,75 psi = 19 kPa (Toleranz ±20%) auf. Blasen Sie den Orca-Boden auf 0,7 bar = 10,2 psi = 70 kPa auf.
+☝︎ Überschreiten Sie niemals die auf dem Tragfähigkeitsschild und den Ventilschildern angegebenen Werte! Blasen Sie die Bootschläuche auf 0,25 bar = 3,6 psi = 25 kPa und den Orca-Boden auf 0,7 bar = 10,2 psi = 70 kPa (Toleranz ±20%) auf.
 
 ☝︎ Verwenden Sie keine mechanischen Kompressoren zum Aufblasen des Bootes. Die mitgelieferte Handpumpe ist so eingestellt, dass sie den richtigen Druck für Ihr Boot erzeugt. Falls gewünscht, kann eine elektrische Pumpe als optionales Zubehör bei Ihrem DinghyGo-Händler bezogen werden. Verwenden Sie die korrekten Druckeinstellungen für ein ordnungsgemäßes Aufblasen.
 
@@ -404,14 +404,16 @@ Die Segelset-Tasche enthält die komplette Segelausrüstung. Legen Sie alle Sege
 
 #### 3.8.1 Installieren des Mastfußbretts, der Sitzbank und der Travellerleine
 
-* Blasen Sie den Bug und die Seitenschläuche teilweise auf (lesen Sie den Abschnitt „Aufpumpen der Schläuche"), sodass diese bereits Form angenommen haben, aber noch nicht voll unter Druck stehen. Blasen Sie den Boden noch nicht auf.
+* Mastfußbrett und Sitzbank lassen sich am einfachsten in Position schieben, bevor das Boot vollständig aufgeblasen ist.
+* Blasen Sie den Bug und die Seitenschläuche teilweise auf (lesen Sie den Abschnitt „Aufpumpen der Schläuche"), sodass diese bereits Form angenommen haben, aber noch nicht voll unter Druck stehen.
 * Schieben Sie das Mastfußbrett unter die Schläuche, bis es vor den Mastfußbrett-Anschlägen auf dem Boden (am Bug) einrastet.
+* Der Boden sollte in diesem Stadium nicht, oder nur teilweise, aufgeblasen sein – gerade so viel, dass das Mastfußbrett fest gegen die Anschläge gedrückt wird.
 * Schieben Sie die Sitzbank / den Schwertkasten auf die Kederleisten der Schläuche, bis sie sich direkt über der Schwertkastenöffnung im Boden befindet.
 * Knoten Sie ein Ende der Travellerleine an das Spiegelauge und befestigen Sie das andere Ende mit dem Karabiner am anderen Spiegelauge.
 
 #### 3.8.2 Aufblasen des Bootes
 
-* Blasen Sie die Schläuche und den Boden vollständig auf (lesen Sie die Abschnitte „Aufpumpen der Schläuche" und „Aufblasen des aufblasbaren Bodens"), sodass Mastfußbrett und Sitzbank / Schwertkasten fest eingeklemmt sind.
+* Blasen Sie die Schläuche auf ihren Enddruck (0,25 bar) und den Boden auf seinen Enddruck (0,70 bar) auf (lesen Sie die Abschnitte „Aufpumpen der Schläuche" und „Aufblasen des aufblasbaren Bodens"), und achten Sie darauf, dass Mastfußbrett und Sitzbank / Schwertkasten beim Druckaufbau fest eingeklemmt bleiben.
 * Befestigen Sie anschließend den flexiblen Teil des Schwertkasten-Einsatzes mit dem Klettverschluss an der Unterseite der Sitzbank / des Schwertkasten.
 * Befestigen Sie die Riemen (lesen Sie den Abschnitt „Anbringen der Riemen").
 
@@ -506,6 +508,8 @@ Die DinghyGo-Boote sind mit teilbaren Riemen, Ruderdollen und einem kombinierten
 * Zum Einsetzen der Riemen in die Ruderdollen halten Sie die Riemen parallel zu den Schläuchen mit dem Blatt nach vorne (nicht nach hinten, sonst gehen sie nicht hinein) und stecken Sie den Metall-Befestigungsbolzen so tief wie möglich in die Ruderdolle.
 * Drehen Sie dann die Riemen mit dem Blatt nach außen, sodass sie in der Ruderdolle einrasten und korrekt verwendet werden können.
 * Wenn die Riemen nicht in Gebrauch sind, können sie entlang der Schläuche verstaut werden, gesichert durch die Ruderdollen und die elastischen Riemenhalter am hinteren Ende der Seitenschläuche.
+
+☝︎ Die Riemen bestehen aus hohlem Aluminiumrohr und sinken, wenn sich ein Rohr mit Wasser füllt. Halten Sie sie in den Ruderdollen befestigt.
 
 ☝︎ Berücksichtigen Sie die örtlichen Verhältnisse, bevor Sie mit Ihrem DinghyGo – ob mit Segelset, Riemen oder Außenbordmotor – aufs Wasser gehen. Es ist möglich, dass die Antriebsleistung des Bootes nicht ausreicht, um gegen eine starke Strömung oder einen starken Fluss anzusegeln.
 

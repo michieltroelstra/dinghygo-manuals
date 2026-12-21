@@ -88,3 +88,12 @@ vervangen door mkdocs + Typst hierboven. De restanten (`public/` build-output,
 `markdown/` pandoc-tussenbestanden, lege `output/`-mappen) zijn op
 2026-08-14 opgeruimd; ze stonden 4 maanden untracked in de working tree.
 `source/` is bewaard — dat zijn de originele 2020-documenten.
+
+## RSI-loop (wekelijks)
+Correcties van Michiel op manual-werk (een fix die hij terugdraait of
+afzwakt, een term die hij bevestigt, "gebruik mijn formulering", "hoort
+niet in de manual") → append een `correction |`-regel aan
+`rsi/logs/<vandaag>.md` (formaat:
+`~/Documents/Neoventures B.V./AI/_architecture/rsi/common/log-format.md`).
+Geen klantnamen of contactgegevens. Regels: `rsi/invariants.md` (M1–M8);
+wekelijks `/rsi-weekly`.

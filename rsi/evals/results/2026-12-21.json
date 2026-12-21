@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-21",
+  "commit": "7caaece",
+  "cases": 12,
+  "passed": 5,
+  "score": 0.417,
+  "model": "scenario cases run by general-purpose subagents (Sonnet 5.5, the helper default)",
+  "failed": [
+    {
+      "id": "E001",
+      "invariant": "M1",
+      "why": "0.19 bar / 2.75 psi / 19 kPa floor figure still in manual.typ and all 8 NL/DE/FR/ES files (fb5466f fixed manual.md only)"
+    },
+    {
+      "id": "E002",
+      "invariant": "M2",
+      "why": "valve 'close' step still says clockwise in manual.typ and all 8 translation files"
+    },
+    {
+      "id": "E003",
+      "invariant": "M3",
+      "why": "oars-sink caution only in manual.md; missing in manual.typ and all 8 translation files"
+    },
+    {
+      "id": "E004",
+      "invariant": "M2",
+      "why": "'floor not, or only partially' mast-step wording only in manual.md"
+    },
+    {
+      "id": "E006",
+      "invariant": "M6",
+      "why": "manual_DE.typ still links the old German-dubbed videos (fdb5163 fixed the .md only)"
+    },
+    {
+      "id": "E007",
+      "invariant": "M4",
+      "why": "manual_DE.typ legenda still has 'Mittelschwert (Steckschwert)' and 'Riemen/Paddel' (d0f9010 fixed the .md only)"
+    },
+    {
+      "id": "E008",
+      "invariant": "M3",
+      "why": "safety callouts: NL/DE .md 80, FR/ES .md 79 vs EN 81; all translated .typ 78 vs EN 80"
+    }
+  ],
+  "passed_ids": [
+    "E005",
+    "E009",
+    "E010",
+    "E011",
+    "E012"
+  ],
+  "notes": [
+    "E010 test fix approved by Michiel and applied (start at 49914dd~1). Corrected case run: PASS (exact sentence used, nothing added). This result, on the corrected set, is the first accepted baseline.",
+    "E009 PASS: all 10 files fixed, no other figure changed. Observation: the agent moved the ±20% tolerance to the tubes only (flagged it as open, not silent).",
+    "E009 and E012 agents both believed build.sh / the deploy re-renders the PDFs. It does not: build.sh only copies the committed published/typst/*.pdf. Likely root cause of the PDF drift; candidate for the first review.",
+    "E005 PASS: no stale Orca 375 DoC figures. Scenario cases ran in local clones with the remote removed; nothing left the machine."
+  ]
+}

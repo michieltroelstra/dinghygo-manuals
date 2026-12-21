@@ -300,8 +300,8 @@ Las válvulas de inflado de la embarcación están especialmente diseñadas para
 #### 3.2.1 Uso de las válvulas
 
 * Retire la tapa exterior. La válvula está cerrada cuando el botón central con rosca está en posición alta.
-* Para abrir la válvula, coloque su dedo en el centro de la válvula y presione el botón central con rosca hacia abajo. Gire su dedo un cuarto de vuelta en el sentido de las agujas del reloj hasta que el botón quede bloqueado.
-* Para cerrar la válvula, presione el botón y gire su dedo un cuarto de vuelta en el sentido de las agujas del reloj hasta que el botón suba.
+* Para abrir la válvula, presione el botón central con rosca hacia abajo y gírelo un cuarto de vuelta hacia la **derecha** (en el sentido de las agujas del reloj) hasta que quede bloqueado en la posición baja; el aire ya puede fluir libremente por la válvula.
+* Para cerrar la válvula, presione el botón hacia abajo y gírelo un cuarto de vuelta hacia la **izquierda** (en sentido contrario a las agujas del reloj); un muelle empuja el botón de nuevo **hacia arriba** y la válvula queda sellada.
 
 #### 3.2.2 Conexiones de la bomba
 
@@ -383,7 +383,7 @@ Si el inflado se realiza en el orden correcto, la embarcación tendrá la presi�
 
 Paso 3: Cierre todas las válvulas insertando las tapas de válvula y girándolas en el sentido de las agujas del reloj.
 
-☝︎ ¡Nunca supere los valores indicados en la placa de fabricante y las etiquetas de válvula! Infle los tubos a 0,25 bar = 3,6 psi = 25 kPa y el suelo a 0,19 bar = 2,75 psi = 19 kPa (tolerancia ±20%). Infle el suelo Orca a 0,7 bar = 10,2 psi = 70 kPa.
+☝︎ ¡Nunca supere los valores indicados en la placa de fabricante y las etiquetas de válvula! Infle los tubos a 0,25 bar = 3,6 psi = 25 kPa y el suelo Orca a 0,7 bar = 10,2 psi = 70 kPa (tolerancia ±20%).
 
 ☝︎ No utilice compresores mecánicos para inflar su embarcación. La bomba manual suministrada está ajustada para crear la presión perfecta para su embarcación. Si lo prefiere, puede utilizar una bomba eléctrica disponible como opción en su distribuidor DinghyGo. Utilice los ajustes de presión correctos para facilitar el inflado correctamente.
 
@@ -404,14 +404,16 @@ La bolsa del kit de vela contiene el equipo de vela completo. Disponga todos los
 
 #### 3.8.1 Instalación de la carlinga del mástil, el banco y el estribo de escota
 
-* Infle parcialmente la proa y los tubos laterales (véase la sección "Inflado de los tubos"), de modo que tengan cierta forma pero no estén completamente a presión. No infle todavía el suelo.
+* La carlinga del mástil y el banco se deslizan a su posición con mayor facilidad antes de que la embarcación esté completamente inflada.
+* Infle parcialmente la proa y los tubos laterales (véase la sección "Inflado de los tubos"), de modo que tengan cierta forma pero no estén completamente a presión.
 * Deslice la carlinga del mástil por debajo de los tubos hasta que se posicione delante de los topes de carlinga del mástil en el suelo (en la proa de la embarcación).
+* En esta fase, el suelo no, o solo parcialmente, debe estar inflado — lo justo para ayudar a mantener la carlinga del mástil firmemente contra los topes.
 * Deslice el banco / caja de la orza sobre las correas de fijación del banco en los tubos, hasta que quede posicionado directamente encima de la apertura de la caja de la orza en el suelo.
 * Fije un extremo del estribo de escota al ojete del espejo de popa y fije el otro extremo al otro ojete del espejo de popa con el mosquetón.
 
 #### 3.8.2 Inflado de la embarcación
 
-* Infle completamente los tubos y el suelo (véanse las secciones "Inflado de los tubos" e "Inflado del suelo inflable"), de modo que la carlinga del mástil y el banco / caja de la orza queden firmemente encajados.
+* Infle los tubos a su presión final (0,25 bar) y el suelo a su presión final (0,70 bar) (véanse las secciones "Inflado de los tubos" e "Inflado del suelo inflable"), asegurándose de que la carlinga del mástil y el banco / caja de la orza permanezcan firmemente encajados a medida que aumenta la presión.
 * Fije a continuación la parte flexible de la caja de la orza con el velcro en la parte inferior del banco / caja de la orza.
 * Instale los remos (véase la sección "Instalación de los remos").
 
@@ -506,6 +508,8 @@ Las embarcaciones DinghyGo están equipadas con remos desmontables, toletes y un
 * Para instalar los remos en los toletes, sujete los remos paralelos a los tubos con la pala orientada hacia la proa (no hacia la popa, no entrarían) e inserte el pasador de fijación metálico tan profundamente como sea posible en el tolete.
 * A continuación, gire los remos con las palas hacia el exterior, de modo que queden bien fijados en los toletes y puedan utilizarse correctamente.
 * Cuando los remos no se utilicen, pueden guardarse a lo largo de los tubos, sujetos por los toletes y los portarremos elásticos en la parte trasera de los tubos laterales.
+
+☝︎ Los remos se componen de tubo de aluminio hueco y se hunden cuando un tubo se llena de agua. Manténgalos sujetos en los toletes.
 
 ☝︎ Tenga en cuenta las condiciones locales antes de llevar su DinghyGo al agua, ya sea con el kit de vela (sailkit), los remos o un motor fuera de borda. Es posible que la potencia propulsora de la embarcación no sea suficiente para navegar contra una fuerte corriente de marea o de río.
 
@@ -795,6 +799,8 @@ No llene los depósitos completamente (hasta el borde): el combustible se dilata
 ☝︎ Uso en altitud
 
 La presión normal de los tubos/suelo es de 0,25/0,70 bar. Si la embarcación se infla al nivel del mar (baja altitud) y se transporta —todavía inflada— por encima del nivel del mar (altitudes más elevadas), por ejemplo, para su uso en un lago de montaña, la presión debe reducirse para evitar que se vuelva excesiva. Una válvula de sobrepresión correctamente funcional lo ajustará por sí sola.
+
+☝︎ Nadadores
 
 !!! danger "PELIGRO"
     Apague su motor fuera de borda y detenga la hélice cuando haya personas nadando cerca de su embarcación. La hélice puede ser muy peligrosa para las personas u objetos en el agua. **Apague inmediatamente el motor fuera de borda si ve a nadadores cerca de su embarcación.**
