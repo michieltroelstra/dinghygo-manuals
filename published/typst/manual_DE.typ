@@ -436,7 +436,7 @@ Die Installation des Außenbordmotors und weitere Betriebsanweisungen sind im Ka
   (8, "Großschot"),
   (25, "D-Öse"),
   (9, "Travellerblock mit Schnellverschluss"),
-  (26, "Mittelschwert (Steckschwert)"),
+  (26, "Mittelschwert"),
   (10, "Klettband"),
   (27, "Festes Teil Schwertkasten"),
   (11, "Klemme Unterliekstrecker"),
@@ -517,7 +517,7 @@ Die Installation des Außenbordmotors und weitere Betriebsanweisungen sind im Ka
   (35, "Ventil Boden (Nr. 4)"),
   (48, "Ruderdolle"),
   (36, "Ventil (Nr. 1)"),
-  (49, "Riemen/Paddel"),
+  (49, "Riemen"),
   (37, "Deck"),
   (50, "Ventil (Nr. 3)"),
   (38, "Handgriff Vorschiff"),
@@ -605,8 +605,8 @@ Die Bootsventile sind speziell für eine sichere und komfortable Nutzung konstru
 === 3.2.1 Bedienung des Ventils
 
 - Nehmen Sie die äußere Schutzkappe ab. Das Ventil ist geschlossen, wenn sich der mittlere Drehknopf in der oberen Stellung befindet.
-- Zum Öffnen des Ventils positionieren Sie einen Finger in der Mitte des Ventils, drücken Sie den mittleren Drehknopf nach unten und drehen Sie den Finger ¼ Umdrehung im Uhrzeigersinn, bis der Knopf einrastet.
-- Zum Schließen des Ventils drücken Sie den Knopf und drehen Sie den Finger ¼ Umdrehung im Uhrzeigersinn, bis der Knopf wieder herausfährt.
+- Zum Öffnen des Ventils drücken Sie den mittleren Drehknopf nach unten und drehen Sie ihn ¼ Umdrehung nach *rechts* (im Uhrzeigersinn), bis er in der unteren Stellung einrastet – nun kann die Luft frei durch das Ventil strömen.
+- Zum Schließen des Ventils drücken Sie den Knopf nach unten und drehen Sie ihn ¼ Umdrehung nach *links* (gegen den Uhrzeigersinn); eine Feder drückt den Knopf wieder nach *oben* und verschließt das Ventil.
 
 === 3.2.2 Anschluss der Pumpe
 
@@ -638,7 +638,7 @@ Ihr DinghyGo wird mit einem Segelset geliefert, das Folgendes enthält:
 
 - Sitzbank (Orca 375 enthält 2 Fock-Klemmen) / Schwertkasten
 - Mastfußbrett
-- Mittelschwert (Steckschwert)
+- Mittelschwert
 - Ruder
 - Teilbarer Mast
 - Teilbarer Baum
@@ -686,7 +686,7 @@ Wenn das Aufblasen in der richtigen Reihenfolge erfolgt, sind alle Kammern mit d
 
 Schritt 3: Schließen Sie alle Ventile durch Aufstecken und rechtsseitiges Festdrehen der Staubschutzkappen.
 
-#advice[Überschreiten Sie niemals die auf dem Tragfähigkeitsschild und den Ventilschildern angegebenen Werte! Blasen Sie die Bootschläuche auf 0,25 bar = 3,6 psi = 25 kPa und den Boden auf 0,19 bar = 2,75 psi = 19 kPa (Toleranz ±20%) auf. Blasen Sie den Orca-Boden auf 0,7 bar = 10,2 psi = 70 kPa auf.]
+#advice[Überschreiten Sie niemals die auf dem Tragfähigkeitsschild und den Ventilschildern angegebenen Werte! Blasen Sie die Bootschläuche auf 0,25 bar = 3,6 psi = 25 kPa und den Orca-Boden auf 0,7 bar = 10,2 psi = 70 kPa (Toleranz ±20%) auf.]
 
 #advice[Verwenden Sie keine mechanischen Kompressoren zum Aufblasen des Bootes. Die mitgelieferte Handpumpe ist so eingestellt, dass sie den richtigen Druck für Ihr Boot erzeugt. Falls gewünscht, kann eine elektrische Pumpe als optionales Zubehör bei Ihrem DinghyGo-Händler bezogen werden. Verwenden Sie die korrekten Druckeinstellungen für ein ordnungsgemäßes Aufblasen.]
 
@@ -706,14 +706,16 @@ Die Segelset-Tasche enthält die komplette Segelausrüstung. Legen Sie alle Sege
 
 === 3.8.1 Installieren des Mastfußbretts, der Sitzbank und der Travellerleine
 
-- Blasen Sie den Bug und die Seitenschläuche teilweise auf (lesen Sie den Abschnitt „Aufpumpen der Schläuche"), sodass diese bereits Form angenommen haben, aber noch nicht voll unter Druck stehen. Blasen Sie den Boden noch nicht auf.
+- Mastfußbrett und Sitzbank lassen sich am einfachsten in Position schieben, bevor das Boot vollständig aufgeblasen ist.
+- Blasen Sie den Bug und die Seitenschläuche teilweise auf (lesen Sie den Abschnitt „Aufpumpen der Schläuche"), sodass diese bereits Form angenommen haben, aber noch nicht voll unter Druck stehen.
 - Schieben Sie das Mastfußbrett unter die Schläuche, bis es vor den Mastfußbrett-Anschlägen auf dem Boden (am Bug) einrastet.
+- Der Boden sollte in diesem Stadium nicht, oder nur teilweise, aufgeblasen sein – gerade so viel, dass das Mastfußbrett fest gegen die Anschläge gedrückt wird.
 - Schieben Sie die Sitzbank / den Schwertkasten auf die Kederleisten der Schläuche, bis sie sich direkt über der Schwertkastenöffnung im Boden befindet.
 - Knoten Sie ein Ende der Travellerleine an das Spiegelauge und befestigen Sie das andere Ende mit dem Karabiner am anderen Spiegelauge.
 
 === 3.8.2 Aufblasen des Bootes
 
-- Blasen Sie die Schläuche und den Boden vollständig auf (lesen Sie die Abschnitte „Aufpumpen der Schläuche" und „Aufblasen des aufblasbaren Bodens"), sodass Mastfußbrett und Sitzbank / Schwertkasten fest eingeklemmt sind.
+- Blasen Sie die Schläuche auf ihren Enddruck (0,25 bar) und den Boden auf seinen Enddruck (0,70 bar) auf (lesen Sie die Abschnitte „Aufpumpen der Schläuche" und „Aufblasen des aufblasbaren Bodens"), und achten Sie darauf, dass Mastfußbrett und Sitzbank / Schwertkasten beim Druckaufbau fest eingeklemmt bleiben.
 - Befestigen Sie anschließend den flexiblen Teil des Schwertkasten-Einsatzes mit dem Klettverschluss an der Unterseite der Sitzbank / des Schwertkasten.
 - Befestigen Sie die Riemen (lesen Sie den Abschnitt „Anbringen der Riemen").
 
@@ -803,6 +805,8 @@ Die DinghyGo-Boote sind mit teilbaren Riemen, Ruderdollen und einem kombinierten
 - Zum Einsetzen der Riemen in die Ruderdollen halten Sie die Riemen parallel zu den Schläuchen mit dem Blatt nach vorne (nicht nach hinten, sonst gehen sie nicht hinein) und stecken Sie den Metall-Befestigungsbolzen so tief wie möglich in die Ruderdolle.
 - Drehen Sie dann die Riemen mit dem Blatt nach außen, sodass sie in der Ruderdolle einrasten und korrekt verwendet werden können.
 - Wenn die Riemen nicht in Gebrauch sind, können sie entlang der Schläuche verstaut werden, gesichert durch die Ruderdollen und die elastischen Riemenhalter am hinteren Ende der Seitenschläuche.
+
+#advice[Die Riemen bestehen aus hohlem Aluminiumrohr und sinken, wenn sich ein Rohr mit Wasser füllt. Halten Sie sie in den Ruderdollen befestigt.]
 
 #advice[Berücksichtigen Sie die örtlichen Verhältnisse, bevor Sie mit Ihrem DinghyGo — ob mit Segelset, Riemen oder Außenbordmotor — aufs Wasser gehen. Es ist möglich, dass die Antriebsleistung des Bootes nicht ausreicht, um gegen eine starke Strömung oder einen starken Fluss anzusegeln.]
 
@@ -1004,6 +1008,8 @@ Der Boden des DinghyGo ist in „V"-Form konstruiert. Dies verbessert die Fahrei
 
 #advice[Wind- und Wellenbedingungen können für Ihren DinghyGo sehr gefährlich sein. Das Boot kann kentern, wenn die Last nicht gleichmäßig verteilt ist, insbesondere wenn zu wenig Gewicht im Bug ist und Wind und Strömung gegen das Boot arbeiten.]
 
+#advice[Eine gute Last- und Gewichtsverteilung drückt den Bug nach unten und schafft eine sichere Situation.]
+
 #advice[Die Kavitationsplatte am Motor sollte sich etwa 20 mm unterhalb des Bodens des Spiegels befinden. Steht der Motor zu hoch: Kavitation (Luftblasen und Schlupf am Propeller). Steht der Motor zu tief: Widerstand und Wassereintritt. In beiden Fällen verlieren Sie Geschwindigkeit. Befragen Sie Ihren DinghyGo-Händler oder Außenbordmotorhändler.]
 
 #advice[Wir empfehlen, das Boot bei allen Geschwindigkeiten horizontal zu halten. Nutzen Sie das Gewicht der Passagiere, um sicherzustellen, dass das Boot horizontal liegt.]
@@ -1027,6 +1033,8 @@ Der Boden des DinghyGo ist in „V"-Form konstruiert. Dies verbessert die Fahrei
 #advice[Kraftstofftank: Stellen Sie tragbare Tanks auf einem weichen Untergrund ab und befestigen Sie sie mit einem Gurt am Boot. Nehmen Sie tragbare Tanks zum Befüllen aus dem Boot. Befüllen Sie die Tanks im Freien, fern von Wärme, Funken oder offenen Flammen. Befüllen Sie die Tanks nicht bis zum Rand.]
 
 #advice[Betrieb in Hochlagen: Der normale Schlauch-/Bodendruck beträgt 0,25/0,70 bar. Wenn das Boot auf Meereshöhe aufgeblasen und dann in höhere Lagen transportiert wird, muss der Druck reduziert werden. Ein ordnungsgemäß funktionierendes Überdruckventil reguliert dies selbstständig.]
+
+#advice[Schwimmen]
 
 #danger[Schalten Sie Ihren Außenbordmotor ab und stoppen Sie den Propeller, wenn Personen in der Nähe Ihres Wasserfahrzeugs schwimmen. Der Propeller kann für Personen oder Gegenstände im Wasser sehr gefährlich sein. *Schalten Sie den Außenbordmotor sofort ab, wenn Sie Schwimmer in der Nähe Ihres Wasserfahrzeugs bemerken.*]
 
@@ -1146,20 +1154,20 @@ Erhöhte Abgasemissionen (Kohlenwasserstoffe) verursachen die Verschmutzung von 
   = Anhang — Anleitungsvideos
 ]
 
-+ #link("https://youtu.be/PpUNTYxSFDY")[Auspacken Taschen (0:49 Min.)]
-+ #link("https://youtu.be/L0XLs3TuPF4")[Aufblasen (1:39 Min.)]
-+ #link("https://youtu.be/bTWhhxxB430")[Montieren (2:42 Min.)]
-+ #link("https://youtu.be/MeQv0KGgGLo")[Installieren (1:32 Min.)]
-+ #link("https://youtu.be/kEO_EhRJCVo")[Auftakeln (2:42 Min.)]
-+ #link("https://youtu.be/D9vflH5E6gI")[Auftakeln Fock (2:16 Min.)]
-+ #link("https://youtu.be/W3n8JRRiW9A")[Reff anwenden (0:48 Min.)]
-+ #link("https://youtu.be/yxdSrZQdeM0")[Fertig machen zum Segeln (0:43 Min.)]
-+ #link("https://youtu.be/cKa4QFNhdGw")[Schwertkasten abdichten — optional (0:46 Min.)]
-+ #link("https://youtu.be/1hIpWgxyzcg")[Abtakeln (2:21 Min.)]
-+ #link("https://youtu.be/2on8ob-2a3c")[Abtakeln Fock (1:22 Min.)]
-+ #link("https://youtu.be/gU4sUKu-yZE")[Deinstallieren und Luft ablassen (1:17 Min.)]
-+ #link("https://youtu.be/LqRoUNQhI9E")[Einpacken Boot (2:35 Min.)]
-+ #link("https://youtu.be/-kml_pO87J0")[Einpacken Besegelung (1:36 Min.)]
++ #link("https://www.youtube.com/watch?v=zxRh_Q_bZgk")[Auspacken Taschen (0:49 Min.)]
++ #link("https://www.youtube.com/watch?v=oUOsj_yCgS0")[Aufblasen (1:39 Min.)]
++ #link("https://www.youtube.com/watch?v=gg9_5FmfOgU")[Montieren (2:42 Min.)]
++ #link("https://www.youtube.com/watch?v=w_W0ky6Qbvc")[Installieren (1:32 Min.)]
++ #link("https://www.youtube.com/watch?v=_40ACnecYRE")[Auftakeln (2:42 Min.)]
++ #link("https://www.youtube.com/watch?v=xHW386UeXBk")[Auftakeln Fock (2:16 Min.)]
++ #link("https://www.youtube.com/watch?v=bDZj2TI22kE")[Reff anwenden (0:48 Min.)]
++ #link("https://www.youtube.com/watch?v=4Nv_KuIP8kc")[Fertig machen zum Segeln (0:43 Min.)]
++ #link("https://www.youtube.com/watch?v=nhVdMYadaSI")[Schwertkasten abdichten — optional (0:46 Min.)]
++ #link("https://www.youtube.com/watch?v=y6SufQDWvW4")[Abtakeln (2:21 Min.)]
++ #link("https://www.youtube.com/watch?v=AsbNRM45bjU")[Abtakeln Fock (1:22 Min.)]
++ #link("https://www.youtube.com/watch?v=x4nvKOW4H1c")[Deinstallieren und Luft ablassen (1:17 Min.)]
++ #link("https://www.youtube.com/watch?v=h08_MPSnieg")[Einpacken Boot (2:35 Min.)]
++ #link("https://www.youtube.com/watch?v=3k8-jmAr4XQ")[Einpacken Besegelung (1:36 Min.)]
 
 // ─────────────────────────────────────────────
 // ANHANG: GARANTIE

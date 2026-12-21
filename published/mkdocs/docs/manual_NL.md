@@ -300,8 +300,8 @@ De ventielen van de boot zijn speciaal ontworpen voor veilig en comfortabel gebr
 #### 3.2.1 Gebruik van het ventiel
 
 * Verwijder de buitenste dop. Het ventiel is gesloten wanneer de middelste schroefdop bovenop staat.
-* Om het ventiel te openen, plaatst u uw vinger op het midden van het ventiel en drukt u de middelste schroefdop naar beneden. Draai uw vinger ¼ slag met de klok mee totdat de knop vergrendelt.
-* Om het ventiel te sluiten, drukt u de knop in en draait u uw vinger ¼ slag met de klok mee totdat de knop omhoogkomt.
+* Om het ventiel te openen, drukt u de middelste schroefdop naar beneden en draait u deze ¼ slag naar **rechts** (met de klok mee) totdat deze in de onderste stand vergrendelt — de lucht kan nu vrij door het ventiel stromen.
+* Om het ventiel te sluiten, drukt u de knop naar beneden en draait u deze ¼ slag naar **links** (tegen de klok in); een veer duwt de knop weer **omhoog**, waardoor het ventiel wordt afgesloten.
 
 #### 3.2.2 Pompaansluitingen
 
@@ -383,7 +383,7 @@ Als het opblazen in de juiste volgorde wordt uitgevoerd, heeft de boot de juiste
 
 Stap 3: Sluit alle ventielen door de afsluitdoppen te plaatsen en met de klok mee te draaien.
 
-☝︎ Overschrijd nooit de waarden op het capaciteitsplaatje en de ventielplaatjes! Blaas de drijvers op tot 0,25 bar = 3,6 psi = 25 kPa en de bodem tot 0,19 bar = 2,75 psi = 19 kPa (tolerantie ±20%). Blaas de Orca bodem op tot 0,7 bar = 10,2 psi = 70 kPa.
+☝︎ Overschrijd nooit de waarden op het capaciteitsplaatje en de ventielplaatjes! Blaas de drijvers op tot 0,25 bar = 3,6 psi = 25 kPa en de Orca bodem tot 0,7 bar = 10,2 psi = 70 kPa (tolerantie ±20%).
 
 ☝︎ Gebruik geen mechanische compressoren om uw boot op te blazen. De meegeleverde handpomp is afgesteld op de perfecte druk voor uw boot. U kunt desgewenst een elektrische pomp gebruiken die als optie verkrijgbaar is bij uw DinghyGo leverancier. Gebruik de juiste drukinstelling om correct op te blazen.
 
@@ -404,14 +404,16 @@ De zeiltuig tas bevat de complete zeiluitrusting. Leg alle zeilonderdelen uit om
 
 #### 3.8.1 Installeren van de mastvoethouder, zitting en overloop
 
-* Blaas de boeg en zij-drijvers gedeeltelijk op (lees de sectie "vullen van de luchtkamers"), zodat ze enige vorm hebben maar nog niet volledig op druk zijn. Blaas de bodem nog niet op.
+* De mastvoethouder en de zitting schuiven het gemakkelijkst op hun plaats voordat de boot volledig is opgeblazen.
+* Blaas de boeg en zij-drijvers gedeeltelijk op (lees de sectie "vullen van de luchtkamers"), zodat ze enige vorm hebben maar nog niet volledig op druk zijn.
 * Schuif de mastvoethouder onder de drijvers totdat deze voor de afstandshouders van de mastvoethouder op de bodem (aan de voorkant van de boot) vastzit.
+* De bodem moet in dit stadium niet, of slechts gedeeltelijk, zijn opgeblazen — net genoeg om de mastvoethouder stevig tegen de afstandshouders te houden.
 * Schuif de zitting / zwaardkast op de bevestigingspezen op de drijvers, totdat deze direct boven de opening van de zwaardkast in de bodem zit.
 * Bevestig één uiteinde van de overloop aan het overloopoog van de spiegel en bevestig het andere uiteinde aan het andere overloopoog van de spiegel met de carabijnhaak.
 
 #### 3.8.2 Opblazen van de boot
 
-* Blaas de drijvers en de bodem volledig op (lees de sectie "vullen van de luchtkamers" en "vullen van de opblaasbare bodem"), zodat de mastvoethouder en de zitting / zwaardkast stevig worden ingeklemd.
+* Blaas de drijvers op tot hun einddruk (0,25 bar) en de bodem tot zijn einddruk (0,70 bar) (lees de sectie "vullen van de luchtkamers" en "vullen van de opblaasbare bodem"), waarbij u erop let dat de mastvoethouder en de zitting / zwaardkast stevig ingeklemd blijven naarmate de druk oploopt.
 * Bevestig vervolgens het flexibele deel van de zwaardkast met het klitteband aan de onderkant van de zitting / zwaardkast.
 * Bevestig de roeispanen (lees de sectie "installeren van de roeispanen").
 
@@ -506,6 +508,8 @@ De DinghyGo boten zijn uitgerust met deelbare roeispanen, roeidollen en een geco
 * Om de roeispanen in de roeidollen te installeren, houdt u de roeispanen parallel aan de drijvers met het blad naar voren gericht (niet naar achteren, dat lukt niet) en steek de metalen bevestigingspin zo diep mogelijk in de roeidol.
 * Draai vervolgens de roeispanen met de bladen naar buiten, zodat ze in de roeidol zijn vergrendeld en correct kunnen worden gebruikt.
 * Wanneer de roeispanen niet worden gebruikt, kunnen ze langs de drijvers worden opgeborgen, vastgezet door de roeidollen en de elastische roeispaan-houders aan het achtereinde van de zij-drijvers.
+
+☝︎ De roeispanen bestaan uit holle aluminium buis en zinken wanneer een buis zich met water vult. Houd ze vastgezet in de roeidollen.
 
 ☝︎ Houd rekening met lokale omstandigheden voordat u met uw DinghyGo het water op gaat, of het nu met het zeiltuig, roeispanen of een buitenboordmotor is. Het is mogelijk dat het voortstuwingsvermogen van de boot niet sterk genoeg is om tegen een sterke getijden- of rivierstroming in te varen.
 
