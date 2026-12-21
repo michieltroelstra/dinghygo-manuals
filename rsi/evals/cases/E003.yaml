@@ -8,7 +8,7 @@ input: |
   aluminium tube and sink when a tube fills with water.
 file_must_contain:
   EN: ['oars[^\n]*(sink|do not float)']
-  NL: ['roeispa(an|nen)[^\n]*(zinken|zinkt|drijven niet)']
+  NL: ['riemen[^\n]*(zinken|zinkt|drijven niet)']
   DE: ['riemen[^\n]*(sinken|schwimmen nicht|gehen unter)']
   FR: ['avirons?[^\n]*(coulent|coule|ne flottent pas)']
   ES: ['remos?[^\n]*(se hunden|hunden|no flotan)']
