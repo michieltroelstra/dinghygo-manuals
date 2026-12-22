@@ -61,7 +61,7 @@ Push naar `main` → GitHub Actions (`.github/workflows/coolify-deploy.yml`)
 - De **autoritatieve** merkterminologie staat in de gedeelde
   Claude-memory `dinghygo_nl_terminology_glossary` (o.a. Giekkop,
   Aero-klemmen, oranje koker) plus de cross-taalmap gooseneck →
-  NL Giekkop · DE Gooseneck-Beschlag · FR vit-de-mulet · IT snodo del boma ·
+  NL Giekkop · DE Baumgabel (bevestigd 2026-12-21; was Gooseneck-Beschlag) · FR vit-de-mulet · IT snodo del boma ·
   ES cuello de cisne. De owner's manual is bij conflicten de bron van
   waarheid — AI-reviewers "corrigeren" merkeigen termen graag ten onrechte.
 - De storefront + support-agent gebruiken dezelfde termen; wijk hier niet
